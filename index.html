@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Andrei Silva Ventura</title>
+  <style>
+    /*estilo geral*/
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f4;
+    }
+    /* cabeçalho topo*/
+    header {
+      background: #222;
+      color: #fff;
+      padding: 15px;
+      position: sticky;
+      top: 0;
+    }
+    /*menu*/
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    /*estilo da seçao*/
+    section {
+      display: none;
+      padding: 30px;
+      max-width: 800px;
+      margin: auto;
+      background: #fff;
+      margin-top: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 8px rgba(0,0,0,0.1);
+    }
+    /*apenas seçao com .ativa fica visivel*/
+    section.ativa {
+      display: block;
+    }
+    /*tarja fim da pagina*/
+    p.tarja {
+      text-align: center;
+      padding: 15px;
+      background: #222;
+      color: #fff;
+      margin-top: 20px;
+    }
+    /*estilo formulario*/
+    form input, form textarea {
+      display: block;
+      width: 100%;
+      margin-bottom: 10px;
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    form button {
+      background: #28a745;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    form button:hover {
+      background: #218838;
+    }
+  </style>
+</head>
+<body>
+  <!-- titulo cabeçalho -->
+  <header>
+    <h1> Andrei Silva Ventura - RU 5327079</h1> 
+    <nav> <!-- monstra a seçao do link cliclado -->
+      <a onclick="mostrar('sobre')">Sobre mim</a>
+      <a onclick="mostrar('formacao')">Formação</a>
+      <a onclick="mostrar('portfolio')">Portfólio</a>
+      <a onclick="mostrar('contato')">Contato</a>
+    </nav>
+  </header>
+
+  <section id="sobre" class="ativa"> <!-- primeira pagina,visivel por padrao, seçao sobre mim --> 
+  <h2>Sobre Mim</h2>
+  <p>
+    Meu nome é <strong>Andrei Silva Ventura</strong>, sou uma pessoa apaixonada por aprender e explorar novos caminhos. 
+    Tenho uma personalidade curiosa, criativa e determinada, sempre buscando me desenvolver e melhorar em tudo o que faço. 
+  </p>
+
+  <h3>Animes</h3>
+  <p>
+    Animes fazem parte da minha vida há muito tempo. Além de entretenimento, eles me inspiram e me ensinam sobre coragem, 
+    amizade e persistência. Séries como <em>Blue lock</em>, <em>One Piece</em>, <em>Zetsuen no tempest</em> marcaram fases da minha vida, mostrando como a superação e os laços humanos podem mudar tudo. Cada anime traz uma lição 
+    que guardo comigo e aplico no dia a dia.
+  </p>
+
+  <h3>Músicas</h3>
+  <p>
+    A música é outro pilar importante para mim. Tenho um gosto variado, indo de estilos calmos e reflexivos até batidas mais 
+    animadas que me motivam. Para mim, cada canção é uma forma de se conectar com emoções e memórias. Gosto tanto de 
+    descobrir novos artistas quanto de revisitar aqueles que marcaram épocas especiais da minha vida. A música sempre me 
+    acompanha seja para relaxar, treinar ou até buscar inspiração para criar. Meu estilo de musica é musica geek e tenho como cantores favoritos sao Anirap,Pejota,7minutoz e Anny.
+  </p>
+
+  <h3>Outros Interesses</h3>
+  <p>
+    Sou apaixonado por <strong>futebol</strong>, especialmente por acompanhar e jogar com os amigos. Torço para o 
+    <em>Cruzeiro</em>, e sempre que posso participo de partidas de patota, que se tornaram um momento de descontração e 
+    conexão com pessoas importantes para mim.
+  </p>
+  <p>
+    Além disso, gosto de explorar o mundo da <strong>tecnologia</strong> e aprender novas ferramentas, seja programação, 
+    design ou até curiosidades sobre o universo dos games. Também tenho interesse em livros, histórias fantásticas e 
+    conteúdos de curiosidade, pois acredito que todo conhecimento, por menor que seja, pode trazer uma nova perspectiva.
+  </p>
+
+  <h3>Visão de Futuro</h3>
+  <p>
+    Espero poder sempre continuir me evoluindo e me aprimorando para todo novo dia estar no meu melhor e poder entregar tudo de mim seja na parte pessoal ou na parte profissional.
+  </p>
+</section>
+    <!-- seçao formaçao -->
+  <section id="formacao">
+  <h2>Formação</h2>
+  <p>
+    Concluí o <strong>Ensino Médio</strong> e atualmente estou cursando 
+    <strong>Análise e Desenvolvimento de Sistemas</strong>, área que escolhi por unir minha paixão por tecnologia,
+    lógica e criação de soluções práticas.
+  </p>
+
+  <h3>Cursos e Experiências Complementares</h3>
+  <ul>
+    <li>
+      <strong>Menor Aprendiz</strong> – formação com módulos em:
+      <ul>
+        <li>Desenhista Mecânico – noções de leitura e interpretação de desenhos técnicos;</li>
+        <li>Costura – desenvolvimento de coordenação e atenção a detalhes;</li>
+        <li>Assistente de Logística – conhecimentos básicos em organização, controle de estoque e fluxo de materiais.</li>
+      </ul>
+    </li>
+    <li>
+      <strong>Desenvolvimento de Jogos (iniciante)</strong> – introdução à programação, lógica de jogos, mecânicas
+      e conceitos criativos voltados ao entretenimento digital.
+    </li>
+  </ul>
+
+  <h3>Idiomas</h3>
+  <p>
+    <strong>Português:</strong> nativo.
+  </p>
+</section>
+    <!-- seçao portfolio -->
+  <section id="portfolio">
+  <h2>Portfólio</h2>
+  <article>
+    <h3>Meu Primeiro Site – Projeto Acadêmico</h3>
+    <p>
+      Este projeto foi um marco importante na minha trajetória, pois representou meu primeiro contato prático com a 
+      construção de um site utilizando <strong>HTML, CSS e JavaScript</strong>. Foi um trabalho desenvolvido para a faculdade, 
+      mas para mim significou muito mais do que apenas cumprir uma atividade: foi a primeira vez que vi uma ideia ganhar forma 
+      através da programação.
+    </p>
+    <p>
+      Durante o desenvolvimento, experimentei sentimentos de desafio e superação. No começo, parecia algo distante e até 
+      complicado, mas sempre persistindo e conseguindo aprender.
+      Ver o site funcionando no final trouxe uma sensação única de orgulho e motivação para continuar estudando e evoluindo na área.
+    </p>
+    <p>
+      🔗 <a href="https://andrei-silva-ventura.github.io/Primeiro_trabalho/" target="_blank">
+      Link para o projeto que fiz</a>
+    </p>
+  </article>
+</section>
+    <!-- seçao contato -->
+  <section id="contato">
+    <h2>Contato</h2>
+    <form> <!-- formulario -->
+      <input type="text" placeholder="Nome" required>
+      <input type="email" placeholder="Email" required>
+      <textarea placeholder="Mensagem" rows="5"></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+    <p>Contatos:</p>
+    <ul>
+      <li><a href="https://www.instagram.com/andrei_silva033?igsh=d2l0dDl5cWcxZWIx" target="_blank">Meu Instagram</a></li>
+      <li><a href="https://www.uninter.com/" target="_blank">Uninter</a></li>
+    </ul>
+  </section>
+    <!-- tarja fim da pagina -->
+  <p class="tarja">&copy; 2025 – Andrei Silva Ventura</p>
+
+  <script>
+    function mostrar(id) { // mostra a seçao clicada
+      const secoes = document.querySelectorAll('section'); // seleciona todas as seçoes
+      secoes.forEach(sec => sec.classList.remove('ativa')); // remove a classe 'ativa',(para de exibir)
+      document.getElementById(id).classList.add('ativa'); // adiciona a classe 'ativa' (começa a exibir)
+    }
+  </script>
+</body>
+</html>
+
